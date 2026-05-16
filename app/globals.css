@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #fffdf7;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: radial-gradient(circle at top left, rgba(255, 211, 115, 0.18), transparent 35%),
+    radial-gradient(circle at bottom right, rgba(250, 152, 40, 0.14), transparent 28%),
+    #fffdf7;
+}
+
+body {
+  min-height: 100vh;
+  background-image: radial-gradient(circle at 20% 10%, rgba(255, 191, 64, 0.16), transparent 24%),
+    radial-gradient(circle at 85% 5%, rgba(37, 99, 58, 0.08), transparent 18%);
+}
+
+::selection {
+  background: rgba(251, 191, 36, 0.3);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(251, 191, 36, 0.4) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgba(251, 191, 36, 0.35);
+  border-radius: 999px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+ 
